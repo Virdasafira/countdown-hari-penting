@@ -15,7 +15,7 @@ import streamlit as st
 # Konfigurasi
 # ----------------------------------------------------------------------------
 st.set_page_config(
-    page_title="Countdown Hari Penting",
+    page_title="Countdown Hari Penting by virda",
     page_icon="⏳",
     layout="wide",
 )
@@ -225,7 +225,7 @@ def render_header() -> None:
     st.markdown(
         '<div class="app-hero">'
         "<h1>⏳ Countdown Hari Penting</h1>"
-        "<p>Pantau hari penting dan ujianmu dengan hitung mundur otomatis.</p>"
+        "<p>Pantau hari penting dan ujianmu dengan hitung mundur otomatis by virda.</p>"
         "</div>",
         unsafe_allow_html=True,
     )
